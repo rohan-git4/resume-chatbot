@@ -1,0 +1,4 @@
+.env
+venv/
+resume_index/
+__pycache__/
